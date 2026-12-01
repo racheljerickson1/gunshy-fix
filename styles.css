@@ -911,10 +911,15 @@ h3,
 
   .hero-buy .btn,
   .btn-group .btn,
-  .product-cta .btn {
+  .product-cta .btn,
+  .guide-lead-cta .btn {
     width: 100%;
     max-width: 22rem;
   }
+}
+
+.guide-lead-cta {
+  margin-top: 1.25rem;
 }
 
 .prose {
